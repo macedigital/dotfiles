@@ -51,7 +51,7 @@ settings.json
 .local/share/dark-mode.d/
 .local/share/light-mode.d/
 # Exceptions CachyOS
-{{ if eq .host.osId "linux-cachyos" -}}
+{{ if or (eq .host.osId "linux-cachyos") (eq .host.osId "linux-bazzite") -}}
 .bash_profile
 .bashrc
 .config/gtk-3.0/settings.ini

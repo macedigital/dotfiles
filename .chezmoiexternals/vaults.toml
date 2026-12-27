@@ -9,7 +9,7 @@
 # Only available for the following architectures
 {{- if or (eq .chezmoi.arch "amd64") (eq .chezmoi.arch "arm64") }}
 # ArchLinux provides those packages already
-{{- if and (ne .host.osId "linux-arch") (ne .host.osId "linux-cachyos") }}
+{{- if and (ne .host.osId "linux-arch") (ne .host.osId "linux-cachyos") (ne .host.osId "linux-bazzite") }}
 [".local/bin/gocryptfs"]
     type = "archive-file"
     url = {{ gitHubLatestReleaseAssetURL "rfjakob/gocryptfs" ( printf "gocryptfs_*_%s-static_%s.tar.gz" .chezmoi.os .chezmoi.arch ) | quote }}
