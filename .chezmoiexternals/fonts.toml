@@ -4,14 +4,14 @@
 {{- if and (ne .host.osId "linux-cachyos") (ne .host.osId "linux-arch") }}
 [".local/share/fonts/FiraCodeNerdFont"]
     type = "archive"
-    url = "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.4.0/FiraCode.tar.xz"
-    checksum.sha256 = "d83fb093e0e05a531cd6f19886a6ceb884a4fa5ea3b53cf099fc1f30c5b3e47d"
+    url = "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/FiraCode.tar.xz"
+    checksum.sha256 = "68e3bd6164864b8b514605bc34e3a87ac401c8c48682fcce6478c70263340207"
     include = ["FiraCodeNerdFont-*.ttf"]
     private = true
 [".local/share/fonts/MesloLGLNerdFont"]
     type = "archive"
-    url = "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.4.0/Meslo.tar.xz"
-    checksum.sha256 = "a57936d96aefb5cfff0660f3294210ee04705529af6cf811e2274b0923a03939"
+    url = "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Meslo.tar.xz"
+    checksum.sha256 = "6b6624632dc6873dfb7681c3f818e7c01ab601ab707690b6440933bbe57e2b11"
     include = ["MesloLGLNerdFontPropo-*.ttf"]
     private = true
 {{- end }}
